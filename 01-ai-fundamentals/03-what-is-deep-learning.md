@@ -217,15 +217,15 @@ No. RAG is an application architecture that retrieves external information and s
 
 ## 13. Learning Checklist
 
-- [ ] Understand what Deep Learning is.
-- [ ] Understand the relationship between AI, ML and DL.
-- [ ] Understand neural networks.
-- [ ] Understand input, hidden and output layers.
-- [ ] Understand artificial neurons.
-- [ ] Understand forward propagation.
-- [ ] Understand backpropagation.
-- [ ] Understand the connection between DL, LLMs and RAG.
-- [ ] Complete the Lesson 3 quiz.
+- [x] Understand what Deep Learning is.
+- [x] Understand the relationship between AI, ML and DL.
+- [x] Understand neural networks.
+- [x] Understand input, hidden and output layers.
+- [x] Understand artificial neurons.
+- [x] Understand forward propagation.
+- [x] Understand backpropagation.
+- [x] Understand the connection between DL, LLMs and RAG.
+- [x] Complete the Lesson 3 quiz.
 
 ## 14. Next Lesson
 
