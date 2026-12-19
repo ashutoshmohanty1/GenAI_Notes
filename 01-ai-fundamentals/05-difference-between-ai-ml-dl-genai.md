@@ -244,19 +244,19 @@ An LLM is a type of language model commonly used in Generative AI applications t
 
 ## 13. Learning Checklist
 
-- [ ] Understand Artificial Intelligence.
-- [ ] Understand Machine Learning.
-- [ ] Understand Deep Learning.
-- [ ] Understand Generative AI.
-- [ ] Understand the relationship between AI, ML and DL.
-- [ ] Understand why GenAI is not strictly a subset of DL.
-- [ ] Understand the difference between LLM and GenAI.
-- [ ] Understand real-world examples.
-- [ ] Complete the Lesson 5 quiz.
+- [x] Understand Artificial Intelligence.
+- [x] Understand Machine Learning.
+- [x] Understand Deep Learning.
+- [x] Understand Generative AI.
+- [x] Understand the relationship between AI, ML and DL.
+- [x] Understand why GenAI is not strictly a subset of DL.
+- [x] Understand the difference between LLM and GenAI.
+- [x] Understand real-world examples.
+- [x] Complete the Lesson 5 quiz.
 
 ## 14. Next Lesson
 
-Module 1 – Lesson 6: What is an LLM (Large Language Model)?
+Module 1 – Lesson 6: What are LLMs (Large Language Model)?
 
 Topics:
 
